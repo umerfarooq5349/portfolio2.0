@@ -14,7 +14,7 @@ import {
   Briefcase,
   ChevronRight,
 } from "lucide-react";
-import RippleButton from "@/components/lightswind/ripple-button";
+import { LiquidGlassButton } from "@/components/lightswind/liquid-glass-button";
 import { MagneticButton } from "@/components/lightswind/magnetic-button";
 
 export function generateStaticParams() {
@@ -35,12 +35,12 @@ export async function generateMetadata({
     description: service.metaDescription,
     keywords: service.targetKeywords,
     alternates: {
-      canonical: `https://muhammadumer.coderacks.com/services/${service.slug}`,
+      canonical: `https://kiddieaura.com/services/${service.slug}`,
     },
     openGraph: {
       title: `${service.title} | Muhammad Umer Farooq`,
       description: service.metaDescription,
-      url: `https://muhammadumer.coderacks.com/services/${service.slug}`,
+      url: `https://kiddieaura.com/services/${service.slug}`,
       type: "website",
     },
   };
@@ -66,7 +66,7 @@ export default async function ServiceDetailPage({
     provider: {
       "@type": "Person",
       name: "Muhammad Umer Farooq",
-      url: "https://muhammadumer.coderacks.com",
+      url: "https://kiddieaura.com",
       jobTitle: "GoHighLevel & n8n Automation Expert",
     },
     serviceType: service.shortTitle,
@@ -132,16 +132,16 @@ export default async function ServiceDetailPage({
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-7 font-bold">
                 <CalendarCheck size={18} />
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
 
             {service.relatedCaseStudySlug && (
               <Link href={`/projects/${service.relatedCaseStudySlug}`}>
-                <RippleButton variant="outline" className="h-12 px-7 text-xs sm:text-sm font-medium">
+                <LiquidGlassButton variant="outline" className="h-12 px-7 text-xs sm:text-sm font-medium">
                   <span>View Related Case Study</span>
                   <ArrowRight size={14} />
-                </RippleButton>
+                </LiquidGlassButton>
               </Link>
             )}
           </div>
@@ -311,7 +311,7 @@ export default async function ServiceDetailPage({
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-8 font-bold">
                 <CalendarCheck size={18} />
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
           </div>

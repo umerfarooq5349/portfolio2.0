@@ -160,8 +160,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
     ],
     techStack: ["GoHighLevel", "Twilio", "OpenAI", "Zapier", "Slack"],
-    relatedCaseStudySlug: "real-estate-lead-automation",
-    relatedCaseStudyTitle: "Real Estate Speed-to-Lead & Follow-Up Automation",
+    relatedCaseStudySlug: "the-posture-doctor",
+    relatedCaseStudyTitle: "The Posture Doctor — Funnel CRO & Recall Workflows",
   },
   "n8n-automation": {
     slug: "n8n-automation",
@@ -223,8 +223,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
     ],
     techStack: ["n8n", "Docker", "PostgreSQL", "Node.js", "REST APIs", "Webhooks"],
-    relatedCaseStudySlug: "busselton-chiropractic-funnel",
-    relatedCaseStudyTitle: "Busselton Chiropractic EHR Sync & Practice Hub Automation",
+    relatedCaseStudySlug: "coaching-ecosystem-rebuild",
+    relatedCaseStudyTitle: "Multi-Offer Coaching Ecosystem & Webhook Sync",
   },
   "zapier-automation": {
     slug: "zapier-automation",
@@ -292,7 +292,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       "Generic chatbots ask robotic questions and frustrate users. My chatbots use strict prompt engineering, real-time knowledge retrieval, and direct CRM tool access (function calling) to act like your best sales rep.",
     workflowSteps: [
       "Company Knowledge Base Extraction (Services, pricing, FAQs, objections)",
-      "Strict System Persona & Guardrail Engineering (Prevents hallucination)",
+      "Strict System Persona & Scope Boundaries (Grounded in approved answers)",
       "CRM Tool Binding (Checking calendar slots, updating contact fields)",
       "Multi-Platform Integration (Web chat, SMS, WhatsApp, Instagram DM)",
       "Live Human Escalation Trigger (Hands over when prospect asks for an agent)",
@@ -307,7 +307,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
         description: "Extracts budget, timeline, and project requirements conversationally before tagging the lead as Qualified or Disqualified.",
       },
       {
-        title: "Hallucination-Proof Guardrails",
+        title: "Strict Knowledge Boundaries",
         description: "Restricts the AI strictly to approved knowledge assets, ensuring it never invents pricing or makes unauthorized promises.",
       },
       {
@@ -333,6 +333,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
     ],
     techStack: ["OpenAI API", "GoHighLevel", "n8n", "Pinecone", "Webhooks"],
+    relatedCaseStudySlug: "abnehmen-im-liegen-hamburg",
+    relatedCaseStudyTitle: "Abnehmen im Liegen Hamburg — LinaBot 24/7 AI System",
   },
   "lead-follow-up-automation": {
     slug: "lead-follow-up-automation",
@@ -385,8 +387,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
     ],
     techStack: ["GoHighLevel", "Twilio", "n8n", "Zapier"],
-    relatedCaseStudySlug: "real-estate-lead-automation",
-    relatedCaseStudyTitle: "Real Estate Speed-to-Lead Follow-Up Workflow",
+    relatedCaseStudySlug: "abnehmen-im-liegen-hamburg",
+    relatedCaseStudyTitle: "Abnehmen im Liegen Hamburg — Multi-Channel Follow-Up System",
   },
   "appointment-automation": {
     slug: "appointment-automation",
@@ -493,7 +495,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
     ],
     techStack: ["GoHighLevel", "n8n", "Stripe", "PostgreSQL", "Zapier"],
-    relatedCaseStudySlug: "agency-client-onboarding",
-    relatedCaseStudyTitle: "Digital Agency 24-Hour Client Onboarding Pipeline",
+    relatedCaseStudySlug: "agency-intake-automation",
+    relatedCaseStudyTitle: "Agency Client Onboarding & Intake Automation",
   },
 };

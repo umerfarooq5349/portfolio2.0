@@ -119,9 +119,9 @@ const rawProjects: ProjectItem[] = [
     ],
     results: [
       "Captured and organized over 285 active patient leads inside a centralized, searchable CRM.",
-      "Eliminated manual info-pack emailing, saving the front desk 6+ administrative hours per week.",
-      "Increased booking conversion through 11 targeted, condition-specific educational sequences.",
-      "Created a robust, scalable patient acquisition engine ahead of ongoing paid ad traffic.",
+      "Eliminated manual info-pack emailing by automating condition-specific PDF delivery for the front desk.",
+      "Created 11 targeted, condition-specific educational follow-up sequences aligned with each patient's inquiry.",
+      "Created a structured, scalable patient acquisition system ready for ongoing paid ad traffic.",
     ],
     testimonial: {
       quote: "By building a complete patient growth system inside GoHighLevel, our clinic now captures, nurtures, and tracks every lead seamlessly. The automated condition-specific follow-ups and instant info packs have saved our front desk countless hours while noticeably increasing booked appointments.",
@@ -148,7 +148,7 @@ const rawProjects: ProjectItem[] = [
       { label: "AI Response Time", value: "< 5 sec" },
       { label: "Channels Unified", value: "WhatsApp + Email" },
       { label: "Automated Workflows", value: "5+" },
-      { label: "Appointment Attendance", value: "Significant Lift" },
+      { label: "Reminders & Follow-Up", value: "Automated" },
     ],
     overview: "Abnehmen im Liegen Hamburg is a premier German wellness and body-contouring clinic offering specialized slimming, muscle toning, and metabolic treatments. As inquiry volume grew, managing disconnected communications across WhatsApp and email began overwhelming the team and risking missed bookings.",
     challenge: [
@@ -189,10 +189,10 @@ const rawProjects: ProjectItem[] = [
       "Comprehensive Clinic Team Operating Guides",
     ],
     results: [
-      "LinaBot answers customer inquiries 24/7 with zero wait time, qualifying prospects before staff involvement.",
-      "Consolidated WhatsApp and email into a single inbox, eliminating app-switching and saving the staff hours each week.",
-      "Automated multi-step reminders drastically cut appointment no-shows, protecting machine utilization.",
-      "Enabled staff to manage daily communications and AI data independently without external technical support.",
+      "LinaBot answers approved customer questions 24/7 with under-five-second responses and hands off complex inquiries to staff.",
+      "Consolidated WhatsApp and email into a single inbox, eliminating app-switching for clinic staff.",
+      "Automated multi-step appointment reminders and post-visit review requests across email and WhatsApp.",
+      "Enabled staff to manage daily communications and AI knowledge data independently with clear SOP guides.",
     ],
     testimonial: {
       quote: "Muhammad and his team did an excellent job building and structuring our systems. From automation to overall setup, everything was handled professionally and with great attention to detail. Communication was clear, timelines were respected, and the results matched exactly what was promised.",
@@ -216,16 +216,16 @@ const rawProjects: ProjectItem[] = [
       website: "https://signup.posturedoctor.com.au/posture-doctor",
     },
     metrics: [
-      { label: "Audit Score Lift", value: "42/100 to Production" },
+      { label: "Funnel Readiness", value: "Production CRO" },
       { label: "Recall Automation", value: "3-Step Smart SMS" },
       { label: "EHR Sync", value: "Practice Hub Realtime" },
-      { label: "Lead Capture", value: "100% Pre-Booking" },
+      { label: "Lead Capture", value: "Pre-Booking Opt-In" },
     ],
-    overview: "The Posture Doctor (operating as Busselton Chiropractic Clinic in Western Australia) provides structured clinical assessments for patients suffering from chronic back pain, sciatica, and postural issues. Ahead of an aggressive paid advertising scale, they partnered with us to audit their funnels, fix severe conversion blockers, and connect GoHighLevel with Practice Hub.",
+    overview: "The Posture Doctor (operating as Busselton Chiropractic Clinic in Western Australia) provides structured clinical assessments for patients suffering from chronic back pain, sciatica, and postural issues. Ahead of an aggressive paid advertising scale, they partnered with us to audit their funnels, fix conversion blockers, and connect GoHighLevel with Practice Hub.",
     challenge: [
-      "An initial technical audit revealed a low 42/100 funnel score, riddled with critical conversion blockers that wasted paid ad spend.",
+      "An initial technical audit uncovered critical funnel copy, layout, and conversion blockers ahead of paid ad campaigns.",
       "Glaring spelling errors in primary headlines ('Undertsand Your Sciatica') degraded patient trust and clinical authority.",
-      "Broken mobile UX caused headlines to clip and CTA buttons to fall below the fold (over 65% of healthcare traffic is mobile).",
+      "Broken mobile UX caused headlines to clip and CTA buttons to fall below the fold for mobile visitors.",
       "Missing lead capture forms meant visitors who did not immediately book an appointment vanished with zero follow-up possible.",
       "Lack of mandatory medical disclaimers exposed the practice to compliance and legal vulnerabilities.",
       "Disconnected systems: Missed appointments inside Practice Hub required tedious manual staff phone recalls.",
@@ -262,10 +262,10 @@ const rawProjects: ProjectItem[] = [
       "Dynamic SMS & Email Practice Hub Template Library",
     ],
     results: [
-      "Turned a leaking 42/100 funnel into an error-free, mobile-optimized asset prepared to convert paid ad traffic safely.",
-      "100% of engaged visitors now have their contact details captured before seeing the calendar, enabling retargeting.",
-      "Completely hands-free recall engine texts patients immediately upon a missed appointment, driving direct rebookings.",
-      "Eliminated duplicate data entry and saved front-desk staff hours of manual follow-up calls every week.",
+      "Turned a leaking funnel into a clean, mobile-optimized booking journey prepared for paid ad traffic.",
+      "Engaged visitors now submit contact details before seeing the calendar, enabling structured CRM follow-up.",
+      "Hands-free recall engine sends staged SMS reminders after a missed appointment with direct rebooking links.",
+      "Eliminated duplicate data entry and replaced manual front-desk follow-up calls with smart kill-switch rules.",
     ],
     testimonial: {
       quote: "The audit was an eye-opener. Fixing our mobile funnel and integrating Practice Hub with automated SMS recalls has plugged our lead leaks and taken the burden of chasing missed appointments completely off our front desk.",
@@ -326,9 +326,9 @@ const rawProjects: ProjectItem[] = [
       "Payment Webhook Reconciliation & Dunning Sequence Logic",
     ],
     results: [
-      "Eliminated 100% of conflicting legacy automations and restored high email deliverability across the entire list.",
-      "Saved coaches over 15 hours weekly with automated Fathom AI meeting notes and action item delivery.",
-      "Zero student onboarding delay: course and software credentials arrive within 90 seconds of payment.",
+      "Resolved conflicting legacy automations and cleaned contact segmentation across the GoHighLevel database.",
+      "Automated Fathom AI meeting transcript summaries and action-item routing directly into Slack channels.",
+      "Replaced manual onboarding steps with automated course and SaaS sub-account provisioning after Stripe checkout.",
     ],
   },
   {
@@ -338,7 +338,7 @@ const rawProjects: ProjectItem[] = [
     subtitle: "White-Labeled GHL & Instantly.ai Cold Email Infrastructure",
     category: "B2B Lead Generation",
     iconType: "envelope",
-    result: "65%+ Cold Open Rate",
+    result: "Outbound Reply Routing",
     tech: ["GoHighLevel White-Label", "Instantly.ai", "Custom SMTP/DNS", "Opportunity Pipelines", "Webhook Routing"],
     client: {
       name: "Corporate eLearning & Content Agency",
@@ -346,7 +346,7 @@ const rawProjects: ProjectItem[] = [
       location: "United States",
     },
     metrics: [
-      { label: "Cold Email Open Rate", value: "65%+" },
+      { label: "Sending Setup", value: "SPF / DKIM / DMARC" },
       { label: "Pipeline Handoff", value: "Real-Time Webhook" },
       { label: "Multi-Week Sequences", value: "Automated Drip" },
       { label: "Setup Architecture", value: "Turnkey" },
@@ -384,9 +384,9 @@ const rawProjects: ProjectItem[] = [
       "Automated AE Lead Routing & Instant Push Alerts",
     ],
     results: [
-      "Achieved a sustained 65%+ open rate and healthy reply rate without risking main agency domain reputation.",
-      "Positive replies are placed into the GHL sales pipeline and routed to sales reps within 30 seconds.",
-      "Generated a steady stream of qualified sales calls with enterprise L&D decision makers.",
+      "Configured authenticated secondary sending domains and structured outreach sequences to protect main agency domain reputation.",
+      "Positive replies from Instantly.ai are automatically placed into the GHL sales pipeline and routed to account executives.",
+      "Created a centralized, trackable outbound pipeline for L&D and enterprise training decision makers.",
     ],
   },
   {
@@ -396,7 +396,7 @@ const rawProjects: ProjectItem[] = [
     subtitle: "Intake-to-Pipeline Automation with Conditional Routing",
     category: "Workflow & Operations",
     iconType: "gear",
-    result: "80% Less Admin Follow-Up",
+    result: "Structured Onboarding Flow",
     tech: ["GoHighLevel", "Zapier", "Slack API", "Google Drive API", "Conditional Routing", "Automated Reminders"],
     client: {
       name: "Full-Service Digital Marketing Agency",
@@ -404,10 +404,10 @@ const rawProjects: ProjectItem[] = [
       location: "Global / Remote",
     },
     metrics: [
-      { label: "Admin Follow-Up Cut", value: "80%" },
-      { label: "Onboarding Cycle", value: "Hours vs Days" },
-      { label: "Asset Collection", value: "100% Automated" },
-      { label: "Team Alignment", value: "Instant Slack Sync" },
+      { label: "Intake Routing", value: "Conditional Forms" },
+      { label: "Workspace Setup", value: "Drive + Slack Auto" },
+      { label: "Asset Collection", value: "Automated Reminders" },
+      { label: "Pipeline Visibility", value: "5-Stage Tracking" },
     ],
     overview: "A fast-growing marketing agency managing paid ads, SEO, and content for dozens of clients struggled with client onboarding friction, delayed asset submission, and manual administrative handoffs.",
     challenge: [
@@ -442,9 +442,9 @@ const rawProjects: ProjectItem[] = [
       "Team Task Assignment & Handoff Automations",
     ],
     results: [
-      "Cut administrative onboarding time by 80%, freeing account managers to focus on campaign strategy.",
-      "Reduced average client onboarding cycle from 8 days down to under 24 hours.",
-      "Eliminated misplaced client assets and missing passwords, creating a polished, professional client experience.",
+      "Replaced manual email chasing with dynamic conditional intake forms and automated reminder drips.",
+      "Automated Google Drive folder creation, private Slack channel setup, and team task assignment upon signup.",
+      "Eliminated scattered asset handoffs so account managers and creative teams see live onboarding status in one pipeline.",
     ],
   },
 ];
@@ -467,8 +467,17 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const project = projectsMap[id];
   if (!project) return { title: "Case Study Not Found" };
   return {
-    title: `${project.title} - Case Study by Muhammad Umer Farooq`,
+    title: `${project.title} - Case Study | Muhammad Umer Farooq`,
     description: project.overview.slice(0, 160),
+    alternates: {
+      canonical: `https://kiddieaura.com/projects/${project.slug}`,
+    },
+    openGraph: {
+      title: `${project.title} - Case Study | Muhammad Umer Farooq`,
+      description: project.overview.slice(0, 160),
+      url: `https://kiddieaura.com/projects/${project.slug}`,
+      type: "article",
+    },
   };
 }
 
@@ -765,7 +774,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ id: 
           <div className="pt-2">
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-8 font-bold">
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
           </div>

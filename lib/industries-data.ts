@@ -27,8 +27,8 @@ export interface IndustryDetail {
   automationOpportunities: string[];
   recommendedArchitecture: string[];
   relevantServices: { title: string; slug: string }[];
-  relevantCaseStudySlug: string;
-  relevantCaseStudyTitle: string;
+  relevantCaseStudySlug?: string;
+  relevantCaseStudyTitle?: string;
   faqs: IndustryFAQ[];
 }
 
@@ -103,8 +103,6 @@ export const INDUSTRIES_DATA: Record<string, IndustryDetail> = {
       { title: "Lead Follow-Up Automation", slug: "lead-follow-up-automation" },
       { title: "AI Chatbot Development", slug: "ai-chatbot-development" },
     ],
-    relevantCaseStudySlug: "real-estate-lead-automation",
-    relevantCaseStudyTitle: "Real Estate Speed-to-Lead & Follow-Up Automation",
     faqs: [
       {
         question: "Can GoHighLevel integrate with our MLS or real estate website?",
@@ -187,8 +185,8 @@ export const INDUSTRIES_DATA: Record<string, IndustryDetail> = {
       { title: "n8n Workflow Automation", slug: "n8n-automation" },
       { title: "CRM Automation", slug: "crm-automation" },
     ],
-    relevantCaseStudySlug: "agency-client-onboarding",
-    relevantCaseStudyTitle: "Digital Agency 24-Hour Client Onboarding Pipeline",
+    relevantCaseStudySlug: "agency-intake-automation",
+    relevantCaseStudyTitle: "Agency Client Onboarding & Intake Automation",
     faqs: [
       {
         question: "Can you configure white-label GoHighLevel for our agency domain and branding?",
@@ -271,8 +269,8 @@ export const INDUSTRIES_DATA: Record<string, IndustryDetail> = {
       { title: "Appointment Automation", slug: "appointment-automation" },
       { title: "GoHighLevel Automation", slug: "gohighlevel-automation" },
     ],
-    relevantCaseStudySlug: "cilem-knauf-systems",
-    relevantCaseStudyTitle: "Abnehmen im Liegen Client Booking & Studio Automation",
+    relevantCaseStudySlug: "abnehmen-im-liegen-hamburg",
+    relevantCaseStudyTitle: "Abnehmen im Liegen Hamburg — 24/7 AI & Booking System",
     faqs: [
       {
         question: "Does missed call text-back work on existing business phone lines?",

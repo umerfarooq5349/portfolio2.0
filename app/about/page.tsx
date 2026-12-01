@@ -234,7 +234,7 @@ export default function AboutPage() {
                   title: "Agency Client Intake Automation",
                   category: "Operations & Onboarding",
                   slug: "agency-intake-automation",
-                  metric: "80% Less Admin Lag",
+                  metric: "Structured Onboarding Flow",
                 },
               ].map((cs) => (
                 <Link

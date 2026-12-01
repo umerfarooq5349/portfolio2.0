@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, Calendar, Clock, BookOpen, UserCheck, CalendarCheck, ChevronRight } from "lucide-react";
-import RippleButton from "@/components/lightswind/ripple-button";
+import { ArrowLeft, Calendar, Clock, BookOpen, CalendarCheck, ChevronRight } from "lucide-react";
 import { MagneticButton } from "@/components/lightswind/magnetic-button";
 
 interface BlogContentSection {
@@ -27,39 +26,39 @@ const rawBlogPosts: BlogPostItem[] = [
   {
     id: "1",
     slug: "gohighlevel-workflow-automation",
-    title: "How to Save 10+ Hours/Week with GHL Workflow Automation",
-    category: "CRM Setup",
+    title: "How to Build a Reliable Lead Follow-Up Workflow in GoHighLevel",
+    category: "GoHighLevel",
     date: "May 12, 2024",
     readTime: "5 min read",
     author: "Muhammad Umer Farooq",
-    overview: "Operational efficiency isn't about working harder; it's about systems doing the heavy lifting. Learn the exact GoHighLevel workflow recipes that reclaim hours of manual admin time every single week.",
+    overview: "A good follow-up workflow does more than send a message. It captures the inquiry, creates a clean record, assigns ownership, responds appropriately, and knows when to stop.",
     content: [
       {
-        sectionTitle: "1. The Lead Auto-Responder (The 2-Minute Rule)",
+        sectionTitle: "1. Immediate Intake and First Response",
         paragraphs: [
-          "Studies show that responding to a lead within 5 minutes increases connection rates by over 391%. Yet, most business owners manually check emails and follow up hours later. With GoHighLevel, we solve this with a simple trigger-to-action workflow.",
-          "Trigger: 'Form Submitted' or 'Facebook Lead Form Submitted'. Action: Create/Update Contact, assign a lead tag, and send an automated personalized SMS & Email. By personalizing the SMS ('Hi {contact.first_name}, thanks for reaching out...'), you initiate an active conversation instantly on autopilot."
+          "Responding promptly while a prospect still remembers submitting their inquiry makes conversations far easier to start. Yet many business owners manually check emails and follow up hours later. With GoHighLevel, a clean trigger-to-action workflow handles this automatically.",
+          "Trigger: 'Form Submitted' or 'Facebook Lead Form Submitted'. Action: Create or update the contact, assign an owner and source tag, and send a personalized SMS or email through your approved channel. Keeping the first message concise and relevant invites an actual reply."
         ]
       },
       {
-        sectionTitle: "2. Round-Robin Lead Assignment & Forced Call Loops",
+        sectionTitle: "2. Ownership Routing & Follow-Up Rules",
         paragraphs: [
-          "When you have multiple agents, manual delegation is slow and prone to bias. We set up user assignment rules using Round-Robin (split evenly or by weighted ratios).",
-          "Furthermore, we utilize GHL's 'Call' action in workflows. When a high-intent lead comes in, GHL dials the agent first. Once the agent answers, a recorded voice says 'New lead from John Smith. Press any key to connect.' The CRM then automatically dials the lead. This forced loop guarantees a sub-2-minute response time."
+          "When multiple team members handle inquiries, manual delegation leads to missed leads and unclear accountability. We configure clear ownership rules using Round-Robin or territory-based routing inside GoHighLevel.",
+          "For high-intent forms, GHL workflows can notify the assigned rep immediately or trigger an outbound call bridge so the prospect hears from a real person without delay."
         ]
       },
       {
-        sectionTitle: "3. Database Reactivation Campaigns (Re-engaging Cold Leads)",
+        sectionTitle: "3. Stop Conditions & Database Reactivation",
         paragraphs: [
-          "Every business has a goldmine of old, unclosed leads sitting in their database. A Database Reactivation (DBR) workflow can generate thousands in revenue in days without spend.",
-          "We extract a list of leads older than 90 days, filter out active customers, and drop them into a drip workflow. The workflow sends a short, low-friction text (e.g. 'Hey {first_name}, are you still looking for help with [service]?'). The replies trigger notification alerts to agents to step in and close the deal."
+          "Equally important as starting follow-up is knowing when to stop. Every follow-up sequence should include goal events and reply triggers so messages halt the moment a prospect replies, books an appointment, or opts out.",
+          "For older, unclosed contacts sitting in your CRM, a segmented reactivation workflow can check whether prospects still need help—routing replies straight to your team while leaving active customers untouched."
         ]
       }
     ],
     takeaways: [
-      "Immediate follow-up leads to 391% higher connection rates.",
-      "Forced call loops connect agents to hot prospects in real-time.",
-      "Database reactivation reactivates dead leads with zero ad spend."
+      "Capture source, create a clean CRM record, and assign an owner on day one.",
+      "Route high-intent inquiries promptly with clear ownership and alerts.",
+      "Always build stop rules and human handoffs so automated messages pause when someone replies or books."
     ],
     serviceLink: {
       title: "GoHighLevel Workflow Automation",
@@ -69,12 +68,12 @@ const rawBlogPosts: BlogPostItem[] = [
   {
     id: "2",
     slug: "n8n-vs-zapier",
-    title: "n8n vs Zapier: Choosing the Right Integration Tool for Scale",
+    title: "n8n vs Zapier: Which Automation Tool Fits Your Workflow?",
     category: "Integrations",
     date: "April 28, 2024",
     readTime: "7 min read",
     author: "Muhammad Umer Farooq",
-    overview: "A granular comparison between the two giants of workflow automation. We analyze costs, logic limits, hosting choices, and how to decide which tool fits your growth stage.",
+    overview: "The right choice depends on complexity, maintenance, task volume, integrations, and who will support the system after launch. A practical comparison.",
     content: [
       {
         sectionTitle: "1. The Pricing Model and Task Limits",
@@ -111,12 +110,12 @@ const rawBlogPosts: BlogPostItem[] = [
   {
     id: "3",
     slug: "ai-chatbot-real-estate-leads",
-    title: "Implementing AI Chatbots to Qualify Real Estate Leads Instantly",
-    category: "AI Automation",
+    title: "How to Design an AI Assistant for Real Estate Lead Qualification",
+    category: "AI Assistants",
     date: "March 15, 2024",
     readTime: "6 min read",
     author: "Muhammad Umer Farooq",
-    overview: "Discover how to combine the OpenAI Assistant API with n8n and GoHighLevel to build an autonomous bot that qualifies incoming buyer/tenant inquiries and books them directly onto calendars.",
+    overview: "A useful property assistant answers approved questions, gathers basic requirements, and helps route a lead to an agent—without inventing listing details or making unsupported claims.",
     content: [
       {
         sectionTitle: "1. Connecting GHL Conversations to OpenAI via n8n",
@@ -141,9 +140,9 @@ const rawBlogPosts: BlogPostItem[] = [
       }
     ],
     takeaways: [
-      "OpenAI Assistants can qualify leads based on custom criteria 24/7.",
-      "Function calling enables AI to check CRM calendar availability and book appointments dynamically.",
-      "An automated human hand-off prevents AI hallucinations from ruining client conversations."
+      "AI assistants can gather basic qualification criteria across approved channels.",
+      "Calendar and CRM integrations allow qualified prospects to book directly.",
+      "Clear knowledge boundaries and human handoff rules ensure unsupported questions go straight to an agent."
     ],
     serviceLink: {
       title: "AI Chatbot Development",
@@ -172,12 +171,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     title: `${post.title} | Muhammad Umer Farooq`,
     description: post.overview.slice(0, 160),
     alternates: {
-      canonical: `https://muhammadumer.coderacks.com/blog/${post.slug}`,
+      canonical: `https://kiddieaura.com/blog/${post.slug}`,
     },
     openGraph: {
       title: `${post.title} | Muhammad Umer Farooq`,
       description: post.overview,
-      url: `https://muhammadumer.coderacks.com/blog/${post.slug}`,
+      url: `https://kiddieaura.com/blog/${post.slug}`,
       type: "article",
     },
   };
@@ -207,17 +206,17 @@ export default async function BlogPostDetail({ params }: { params: Promise<{ id:
     author: {
       "@type": "Person",
       name: "Muhammad Umer Farooq",
-      url: "https://muhammadumer.coderacks.com/about",
+      url: "https://kiddieaura.com/about",
       jobTitle: "GoHighLevel & n8n Automation Expert",
     },
     publisher: {
       "@type": "Person",
       name: "Muhammad Umer Farooq",
-      url: "https://muhammadumer.coderacks.com",
+      url: "https://kiddieaura.com",
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://muhammadumer.coderacks.com/blog/${post.slug}`,
+      "@id": `https://kiddieaura.com/blog/${post.slug}`,
     },
   };
 
@@ -368,7 +367,7 @@ export default async function BlogPostDetail({ params }: { params: Promise<{ id:
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-8 font-bold">
                 <CalendarCheck size={18} />
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
           </div>

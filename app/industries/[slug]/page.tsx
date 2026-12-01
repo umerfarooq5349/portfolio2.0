@@ -14,7 +14,7 @@ import {
   ChevronRight,
   Briefcase,
 } from "lucide-react";
-import RippleButton from "@/components/lightswind/ripple-button";
+import { LiquidGlassButton } from "@/components/lightswind/liquid-glass-button";
 import { MagneticButton } from "@/components/lightswind/magnetic-button";
 
 export function generateStaticParams() {
@@ -35,12 +35,12 @@ export async function generateMetadata({
     description: industry.metaDescription,
     keywords: industry.targetKeywords,
     alternates: {
-      canonical: `https://muhammadumer.coderacks.com/industries/${industry.slug}`,
+      canonical: `https://kiddieaura.com/industries/${industry.slug}`,
     },
     openGraph: {
       title: `${industry.headline} | Muhammad Umer Farooq`,
       description: industry.metaDescription,
-      url: `https://muhammadumer.coderacks.com/industries/${industry.slug}`,
+      url: `https://kiddieaura.com/industries/${industry.slug}`,
       type: "website",
     },
   };
@@ -65,7 +65,7 @@ export default async function IndustryDetailPage({
         <nav aria-label="Breadcrumbs" className="mb-6 flex items-center gap-2 text-xs font-sans text-[var(--ice)]/60">
           <Link href="/" className="hover:text-[var(--accent)] transition-colors">Home</Link>
           <ChevronRight size={12} />
-          <span className="text-[var(--ice)]/50">Industries</span>
+          <Link href="/industries" className="hover:text-[var(--accent)] transition-colors">Industries</Link>
           <ChevronRight size={12} />
           <span className="text-[var(--ice)] font-medium truncate max-w-xs">{industry.name}</span>
         </nav>
@@ -73,11 +73,11 @@ export default async function IndustryDetailPage({
         {/* Back Link */}
         <div className="mb-8">
           <Link
-            href="/services"
+            href="/industries"
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-sans font-medium text-[var(--ice)]/70 hover:text-[var(--accent)] transition-colors"
           >
             <ArrowLeft size={16} />
-            <span>Explore Services</span>
+            <span>Back to All Industries</span>
           </Link>
         </div>
 
@@ -99,16 +99,25 @@ export default async function IndustryDetailPage({
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-7 font-bold">
                 <CalendarCheck size={18} />
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
 
-            <Link href={`/projects/${industry.relevantCaseStudySlug}`}>
-              <RippleButton variant="outline" className="h-12 px-7 text-xs sm:text-sm font-medium">
-                <span>View {industry.name} Case Study</span>
-                <ArrowRight size={14} />
-              </RippleButton>
-            </Link>
+            {industry.relevantCaseStudySlug ? (
+              <Link href={`/projects/${industry.relevantCaseStudySlug}`}>
+                <LiquidGlassButton variant="outline" className="h-12 px-7 text-xs sm:text-sm font-medium">
+                  <span>View {industry.name} Case Study</span>
+                  <ArrowRight size={14} />
+                </LiquidGlassButton>
+              </Link>
+            ) : (
+              <Link href="/projects">
+                <LiquidGlassButton variant="outline" className="h-12 px-7 text-xs sm:text-sm font-medium">
+                  <span>View Case Studies</span>
+                  <ArrowRight size={14} />
+                </LiquidGlassButton>
+              </Link>
+            )}
           </div>
         </header>
 
@@ -217,19 +226,21 @@ export default async function IndustryDetailPage({
             ))}
           </div>
 
-          <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <p className="text-xs font-sans text-[var(--ice)]/60">Featured Case Study</p>
-              <p className="text-sm font-heading font-semibold text-white">{industry.relevantCaseStudyTitle}</p>
+          {industry.relevantCaseStudySlug && industry.relevantCaseStudyTitle && (
+            <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-sans text-[var(--ice)]/60">Featured Case Study</p>
+                <p className="text-sm font-heading font-semibold text-white">{industry.relevantCaseStudyTitle}</p>
+              </div>
+              <Link
+                href={`/projects/${industry.relevantCaseStudySlug}`}
+                className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-[var(--accent)] hover:underline"
+              >
+                <span>Read Full Implementation</span>
+                <ArrowRight size={14} />
+              </Link>
             </div>
-            <Link
-              href={`/projects/${industry.relevantCaseStudySlug}`}
-              className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-[var(--accent)] hover:underline"
-            >
-              <span>Read Full Implementation</span>
-              <ArrowRight size={14} />
-            </Link>
-          </div>
+          )}
         </section>
 
         {/* FAQs */}
@@ -273,7 +284,7 @@ export default async function IndustryDetailPage({
             <Link href="/contact">
               <MagneticButton variant="primary" size="md" className="h-12 px-8 font-bold">
                 <CalendarCheck size={18} />
-                <span>Book a Strategy Call</span>
+                <span>Book Complimentary Call</span>
               </MagneticButton>
             </Link>
           </div>
