@@ -13,6 +13,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://muhammadumer.coderacks.com/sitemap.xml",
+    sitemap: "https://kiddieaura.com/sitemap.xml",
   };
 }

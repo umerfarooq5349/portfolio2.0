@@ -9,7 +9,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://muhammadumer.coderacks.com"),
+  metadataBase: new URL("https://kiddieaura.com"),
   title: {
     default: "GoHighLevel & n8n Automation Expert | Muhammad Umer Farooq",
     template: "%s | Muhammad Umer Farooq",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "agency CRM onboarding",
     "lead follow-up automation",
   ],
-  authors: [{ name: "Muhammad Umer Farooq", url: "https://muhammadumer.coderacks.com" }],
+  authors: [{ name: "Muhammad Umer Farooq", url: "https://kiddieaura.com" }],
   creator: "Muhammad Umer Farooq",
   publisher: "Muhammad Umer Farooq",
   robots: {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://muhammadumer.coderacks.com",
+    url: "https://kiddieaura.com",
     siteName: "Muhammad Umer Farooq",
     title: "GoHighLevel & n8n Automation Expert | Muhammad Umer Farooq",
     description:
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     description: "Building GoHighLevel, n8n and AI automation systems that turn leads into booked clients.",
     images: ["/preview-img.png"],
   },
-  alternates: { canonical: "https://muhammadumer.coderacks.com" },
+  alternates: { canonical: "https://kiddieaura.com" },
 };
 
 import { Header } from "@/components/layout/header";
@@ -85,9 +85,9 @@ export default function RootLayout({
               "@graph": [
                 {
                   "@type": "Person",
-                  "@id": "https://muhammadumer.coderacks.com/#person",
+                  "@id": "https://kiddieaura.com/#person",
                   name: "Muhammad Umer Farooq",
-                  url: "https://muhammadumer.coderacks.com",
+                  url: "https://kiddieaura.com",
                   jobTitle: "GoHighLevel & n8n Automation Expert",
                   description:
                     "Specialist in GoHighLevel, n8n, CRM architecture, and AI lead qualification automation for service businesses.",
@@ -107,11 +107,11 @@ export default function RootLayout({
                 },
                 {
                   "@type": "WebSite",
-                  "@id": "https://muhammadumer.coderacks.com/#website",
-                  url: "https://muhammadumer.coderacks.com",
+                  "@id": "https://kiddieaura.com/#website",
+                  url: "https://kiddieaura.com",
                   name: "Muhammad Umer Farooq | Automation & CRM Specialist",
                   publisher: {
-                    "@id": "https://muhammadumer.coderacks.com/#person",
+                    "@id": "https://kiddieaura.com/#person",
                   },
                 },
               ],

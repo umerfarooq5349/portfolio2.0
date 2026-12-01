@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   description:
     "Learn about Muhammad Umer Farooq, a GoHighLevel & n8n automation specialist who builds production-grade CRM pipelines, speed-to-lead systems, and AI workflows.",
   alternates: {
-    canonical: "https://muhammadumer.coderacks.com/about",
+    canonical: "https://kiddieaura.com/about",
   },
 };
 
@@ -36,7 +36,7 @@ export default function AboutPage() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Muhammad Umer Farooq",
-    url: "https://muhammadumer.coderacks.com/about",
+    url: "https://kiddieaura.com/about",
     jobTitle: "GoHighLevel & n8n Automation Expert",
     sameAs: [
       "https://www.linkedin.com/in/umer-ai-agents/",

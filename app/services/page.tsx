@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Explore dedicated automation services: GoHighLevel CRM setup, n8n workflow engineering, Zapier connections, AI chatbots, lead follow-up, and appointment booking.",
   alternates: {
-    canonical: "https://muhammadumer.coderacks.com/services",
+    canonical: "https://kiddieaura.com/services",
   },
 };
 
