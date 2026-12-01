@@ -47,8 +47,8 @@ export function Footer() {
 
   return (
     <footer className="w-full bg-[var(--background)]/95 border-t border-[var(--border-subtle)] relative overflow-hidden mt-20">
-      <div className="max-w-7xl mx-auto px-6 py-10 md:p-14 z-50 relative">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 md:gap-8 pb-12">
+      <div className="max-w-7xl mx-auto px-6 pt-10 pb-3 md:pt-12 md:pb-4 z-50 relative">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 pb-6">
           {/* Brand section */}
           <div className="flex flex-col space-y-4 sm:col-span-2">
             <Link href="/" className="flex flex-col leading-none">
@@ -110,21 +110,12 @@ export function Footer() {
           </div>
         </div>
 
-        <hr className="border-t border-[var(--border-subtle)] my-8 relative z-20" />
-      </div>
+        <hr className="border-t border-[var(--border-subtle)] mt-4 mb-5 relative z-20" />
 
-      {/* Full-Screen-Width Name Watermark & Bottom Bar Section */}
-      <div className="w-full relative z-10 select-none overflow-hidden pb-4 sm:pb-6 pt-0">
-        {/* Edge-to-edge watermark spanning full screen width */}
-        <div className="w-full pointer-events-auto overflow-hidden px-0 relative z-10">
-          <TextHoverEffect text="Umer Farooq" />
-        </div>
-
-        {/* Footer bottom bar overlaid cleanly on lower portion of watermark */}
-        <div className="max-w-7xl mx-auto px-6 -mt-10 sm:-mt-14 md:-mt-20 lg:-mt-24 relative z-30 flex flex-col md:flex-row justify-between items-center text-sm font-sans space-y-4 md:space-y-0 pt-0">
-
+        {/* Social icons & copyright bar positioned cleanly above the watermark text */}
+        <div className="relative z-30 flex flex-col md:flex-row justify-between items-center text-sm font-sans space-y-4 md:space-y-0 pb-1">
           {/* Icons row */}
-          <div className="flex flex-wrap justify-center gap-6 text-[var(--ice)]/60">
+          <div className="flex flex-wrap justify-center gap-6 text-[var(--ice)]/70">
             {bottomIcons.map((item) => (
               item.disablePreview ? (
                 <a key={item.label} href={item.href} target="_blank" rel="noopener noreferrer" aria-label={item.label} className="hover:text-[var(--accent)] transition-colors">
@@ -145,9 +136,22 @@ export function Footer() {
           </div>
 
           {/* Copyright */}
-          <p className="text-center md:text-right text-[var(--ice)]/60 w-full md:w-auto pt-6 md:pt-0 border-t border-[var(--border-subtle)] md:border-none mt-6 md:mt-0">
+          <p className="text-center md:text-right text-[var(--ice)]/65 w-full md:w-auto pt-4 md:pt-0 border-t border-[var(--border-subtle)] md:border-none">
             &copy; {currentYear} Umer Farooq. All rights reserved.
           </p>
+        </div>
+      </div>
+
+      {/* Full-Screen-Width Name Watermark — blended flush into the bottom edge */}
+      <div
+        className="w-full relative z-10 select-none overflow-hidden pt-1 -mb-2 sm:-mb-3 md:-mb-4"
+        style={{
+          maskImage: "linear-gradient(to bottom, black 50%, rgba(0, 0, 0, 0.45) 82%, transparent 100%)",
+          WebkitMaskImage: "linear-gradient(to bottom, black 50%, rgba(0, 0, 0, 0.45) 82%, transparent 100%)",
+        }}
+      >
+        <div className="w-full pointer-events-auto overflow-hidden px-0 relative z-10">
+          <TextHoverEffect text="Umer Farooq" />
         </div>
       </div>
 
